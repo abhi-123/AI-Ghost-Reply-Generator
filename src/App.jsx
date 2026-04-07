@@ -8,7 +8,8 @@ function App() {
   const [response, setResponse] = useState([]);
   const [copied, setCopied] = useState(false);
 
-  const baseURl = "http://127.0.0.1:8000";
+  //const baseURl = "http://127.0.0.1:8000";
+  const baseURl = "https://ai-ghost-reply-generator.onrender.com";
 
   const handleSubmit = async () => {
     try {

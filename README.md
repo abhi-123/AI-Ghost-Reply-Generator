@@ -8,7 +8,7 @@ Generate **3 short, natural chat replies** (Savage / Funny / Flirty / Profession
 
 <img src="screenshot.png"/>
 
-## 🌐 **Live Demo:** https://ai-smart-manager.vercel.app/
+## 🌐 **Live Demo:** https://ai-ghost-reply-generator.vercel.app/
 
 ## What this is
 
